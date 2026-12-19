@@ -126,13 +126,17 @@ export const projectsData: Project[] = [
         Bagger Flow is a Visual Studio Code Theme with a refined color palette combining elements of other popular
         themes and with a clean and minimal touch of the chef’s touch. Contains carefully customized and exhaustive
         support for JS/TS, JSX/TSX, HTML/CSS and Ruby. It was a long time coming and now it’s finally here. Currently
-        available on the VSCode Marketplace.
+        available on the{" "}
+        <a className="underline" href="https://marketplace.visualstudio.com/items?itemName=kikogoncalves.bagger-flow">
+          VS Code Marketplace
+        </a>
+        .
       </section>
     ),
     startDate: "2024-01-25",
     endDate: "present",
     repo: "https://github.com/kiko-g/bagger-flow-vscode",
-    deployment: "https://marketplace.visualstudio.com/items?itemName=kikogoncalves.bagger-flow",
+    deployment: "https://bagger-flow.vercel.app",
     color: "purple",
     stack: ["Node.js", "JSON"],
     media: [
